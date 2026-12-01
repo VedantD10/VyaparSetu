@@ -1,0 +1,463 @@
+{
+  "defaultUserShop": {
+    "id": "shop-user",
+    "name": "Apna Kirana Store",
+    "owner": "Rameshwar Gupta",
+    "area": "Sitabuldi",
+    "lat": 21.1458,
+    "lng": 79.0882
+  },
+  "products": {
+    "chawal": {
+      "id": "chawal",
+      "name": "Chawal (Rice)",
+      "hiName": "चावल",
+      "mrName": "तांदूळ",
+      "defaultUnit": "kg",
+      "soloPricePerUnit": 42
+    },
+    "cheeni": {
+      "id": "cheeni",
+      "name": "Cheeni (Sugar)",
+      "hiName": "चीनी",
+      "mrName": "साखर",
+      "defaultUnit": "kg",
+      "soloPricePerUnit": 44
+    },
+    "atta": {
+      "id": "atta",
+      "name": "Atta (Wheat Flour)",
+      "hiName": "आटा",
+      "mrName": "गहू पीठ",
+      "defaultUnit": "kg",
+      "soloPricePerUnit": 36
+    },
+    "tel": {
+      "id": "tel",
+      "name": "Cooking Tel (Oil)",
+      "hiName": "तेल",
+      "mrName": "तेल",
+      "defaultUnit": "litre",
+      "soloPricePerUnit": 135
+    },
+    "dal": {
+      "id": "dal",
+      "name": "Toor Dal (Lentils)",
+      "hiName": "दाल",
+      "mrName": "डाळ",
+      "defaultUnit": "kg",
+      "soloPricePerUnit": 128
+    },
+    "namak": {
+      "id": "namak",
+      "name": "Namak (Salt)",
+      "hiName": "नमक",
+      "mrName": "मीठ",
+      "defaultUnit": "kg",
+      "soloPricePerUnit": 22
+    },
+    "saboon": {
+      "id": "saboon",
+      "name": "Saboon (Soap)",
+      "hiName": "साबुन",
+      "mrName": "साबण",
+      "defaultUnit": "pack",
+      "soloPricePerUnit": 32
+    },
+    "chai_patti": {
+      "id": "chai_patti",
+      "name": "Chai Patti (Tea)",
+      "hiName": "चाय पत्ती",
+      "mrName": "चहा पत्ती",
+      "defaultUnit": "kg",
+      "soloPricePerUnit": 280
+    }
+  },
+  "shopkeepers": [
+    {
+      "id": "shop-01",
+      "name": "Santosh Kirana",
+      "owner": "Santosh Deshmukh",
+      "area": "Sitabuldi",
+      "lat": 21.1469,
+      "lng": 79.0895,
+      "needs": [
+        { "productId": "chawal", "quantity": 30, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "cheeni", "quantity": 40, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 5 }
+      ]
+    },
+    {
+      "id": "shop-02",
+      "name": "Mahalaxmi General Store",
+      "owner": "kavita Joshi",
+      "area": "Sitabuldi",
+      "lat": 21.1442,
+      "lng": 79.0864,
+      "needs": [
+        { "productId": "atta", "quantity": 50, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 5 },
+        { "productId": "tel", "quantity": 35, "unit": "litre", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-03",
+      "name": "jai Bhole Provision",
+      "owner": "Mahesh Sahu",
+      "area": "Sitabuldi",
+      "lat": 21.1475,
+      "lng": 79.0851,
+      "needs": [
+        { "productId": "dal", "quantity": 30, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "namak", "quantity": 45, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 7 }
+      ]
+    },
+    {
+      "id": "shop-04",
+      "name": "Gajanan Super Shopee",
+      "owner": "Pravin Kulkarni",
+      "area": "Dharampeth",
+      "lat": 21.1435,
+      "lng": 79.0695,
+      "needs": [
+        { "productId": "chawal", "quantity": 50, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "saboon", "quantity": 48, "unit": "pack", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-05",
+      "name": "Annapurna Grain Bhandar",
+      "owner": "Sunita Patil",
+      "area": "Dharampeth",
+      "lat": 21.1418,
+      "lng": 79.0672,
+      "needs": [
+        { "productId": "cheeni", "quantity": 50, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "chai_patti", "quantity": 25, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-06",
+      "name": "Gokulpeth Daily Needs",
+      "owner": "Nitin Wankhede",
+      "area": "Dharampeth",
+      "lat": 21.1448,
+      "lng": 79.0652,
+      "needs": [
+        { "productId": "atta", "quantity": 40, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "dal", "quantity": 45, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 5 }
+      ]
+    },
+    {
+      "id": "shop-07",
+      "name": "Burhani Kirana Mart",
+      "owner": "Shabbir Bohra",
+      "area": "Itwari",
+      "lat": 21.1532,
+      "lng": 79.1098,
+      "needs": [
+        { "productId": "tel", "quantity": 50, "unit": "litre", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "namak", "quantity": 50, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-08",
+      "name": "Nagarjuna Provision",
+      "owner": "Rajesh Agrawal",
+      "area": "Itwari",
+      "lat": 21.1558,
+      "lng": 79.1132,
+      "needs": [
+        { "productId": "chai_patti", "quantity": 30, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "saboon", "quantity": 40, "unit": "pack", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-09",
+      "name": "kesarwani Bhandar",
+      "owner": "Deepak Kesarwani",
+      "area": "Itwari",
+      "lat": 21.1520,
+      "lng": 79.1150,
+      "needs": [
+        { "productId": "chawal", "quantity": 60, "unit": "kg", "earliestOffsetDays": 8, "latestOffsetDays": 12 }
+      ]
+    },
+    {
+      "id": "shop-10",
+      "name": "Sadar Bazar General Store",
+      "owner": "Harpreet Singh",
+      "area": "Sadar",
+      "lat": 21.1605,
+      "lng": 79.0830,
+      "needs": [
+        { "productId": "tel", "quantity": 25, "unit": "litre", "earliestOffsetDays": 0, "latestOffsetDays": 5 },
+        { "productId": "dal", "quantity": 25, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-11",
+      "name": "Chaoni Apna Bazar",
+      "owner": "Imran Khan",
+      "area": "Sadar",
+      "lat": 21.1628,
+      "lng": 79.0812,
+      "needs": [
+        { "productId": "atta", "quantity": 30, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "chai_patti", "quantity": 35, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-12",
+      "name": "Mount Road Kirana",
+      "owner": "Vikas Bawankule",
+      "area": "Sadar",
+      "lat": 21.1589,
+      "lng": 79.0856,
+      "needs": [
+        { "productId": "namak", "quantity": 30, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "saboon", "quantity": 36, "unit": "pack", "earliestOffsetDays": 0, "latestOffsetDays": 5 }
+      ]
+    },
+    {
+      "id": "shop-13",
+      "name": "Sai Krupa Kirana",
+      "owner": "Mangesh Thakre",
+      "area": "Manish Nagar",
+      "lat": 21.0948,
+      "lng": 79.0625,
+      "needs": [
+        { "productId": "chawal", "quantity": 40, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "cheeni", "quantity": 30, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-14",
+      "name": "Somwariya Super Store",
+      "owner": "Anita Raut",
+      "area": "Manish Nagar",
+      "lat": 21.0962,
+      "lng": 79.0641,
+      "needs": [
+        { "productId": "chawal", "quantity": 35, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "atta", "quantity": 45, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    },
+    {
+      "id": "shop-15",
+      "name": "Wardha Road Provision",
+      "owner": "Suresh Meshram",
+      "area": "Manish Nagar",
+      "lat": 21.0929,
+      "lng": 79.0608,
+      "needs": [
+        { "productId": "tel", "quantity": 30, "unit": "litre", "earliestOffsetDays": 0, "latestOffsetDays": 6 },
+        { "productId": "dal", "quantity": 40, "unit": "kg", "earliestOffsetDays": 0, "latestOffsetDays": 6 }
+      ]
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup-shree",
+      "name": "Shree Traders",
+      "market": "Itwari Wholesale Mandi",
+      "deliveryDays": 2,
+      "transportCost": 150,
+      "minOrderQty": 50,
+      "catalog": {
+        "chawal": [
+          { "minQty": 0, "price": 40.5 },
+          { "minQty": 50, "price": 38.5 },
+          { "minQty": 100, "price": 36.5 },
+          { "minQty": 200, "price": 35.0 }
+        ],
+        "cheeni": [
+          { "minQty": 0, "price": 42.5 },
+          { "minQty": 50, "price": 40.5 },
+          { "minQty": 100, "price": 38.5 },
+          { "minQty": 200, "price": 37.5 }
+        ],
+        "atta": [
+          { "minQty": 0, "price": 34.5 },
+          { "minQty": 50, "price": 32.5 },
+          { "minQty": 100, "price": 31.0 },
+          { "minQty": 200, "price": 29.8 }
+        ],
+        "dal": [
+          { "minQty": 0, "price": 124.0 },
+          { "minQty": 50, "price": 119.0 },
+          { "minQty": 100, "price": 115.0 },
+          { "minQty": 200, "price": 111.0 }
+        ]
+      }
+    },
+    {
+      "id": "sup-kalamna",
+      "name": "Kalamna Agro Wholesale",
+      "market": "Kalamna APMC Yard",
+      "deliveryDays": 3,
+      "transportCost": 280,
+      "minOrderQty": 100,
+      "catalog": {
+        "chawal": [
+          { "minQty": 0, "price": 40.0 },
+          { "minQty": 50, "price": 38.0 },
+          { "minQty": 100, "price": 36.0 },
+          { "minQty": 200, "price": 34.2 }
+        ],
+        "cheeni": [
+          { "minQty": 0, "price": 42.0 },
+          { "minQty": 50, "price": 40.0 },
+          { "minQty": 100, "price": 38.2 },
+          { "minQty": 200, "price": 36.8 }
+        ],
+        "atta": [
+          { "minQty": 0, "price": 34.0 },
+          { "minQty": 50, "price": 32.0 },
+          { "minQty": 100, "price": 30.2 },
+          { "minQty": 200, "price": 28.8 }
+        ],
+        "dal": [
+          { "minQty": 0, "price": 123.0 },
+          { "minQty": 50, "price": 118.0 },
+          { "minQty": 100, "price": 113.5 },
+          { "minQty": 200, "price": 109.5 }
+        ],
+        "namak": [
+          { "minQty": 0, "price": 20.0 },
+          { "minQty": 50, "price": 18.0 },
+          { "minQty": 100, "price": 16.5 },
+          { "minQty": 200, "price": 15.2 }
+        ]
+      }
+    },
+    {
+      "id": "sup-vidarbha",
+      "name": "Vidarbha Grain & Oil Co.",
+      "market": "Maskasath Market",
+      "deliveryDays": 1,
+      "transportCost": 180,
+      "minOrderQty": 40,
+      "catalog": {
+        "chawal": [
+          { "minQty": 0, "price": 41.0 },
+          { "minQty": 50, "price": 39.2 },
+          { "minQty": 100, "price": 37.5 },
+          { "minQty": 200, "price": 36.0 }
+        ],
+        "tel": [
+          { "minQty": 0, "price": 131.0 },
+          { "minQty": 50, "price": 126.0 },
+          { "minQty": 100, "price": 121.0 },
+          { "minQty": 200, "price": 117.0 }
+        ],
+        "dal": [
+          { "minQty": 0, "price": 125.0 },
+          { "minQty": 50, "price": 120.5 },
+          { "minQty": 100, "price": 116.5 },
+          { "minQty": 200, "price": 113.0 }
+        ],
+        "chai_patti": [
+          { "minQty": 0, "price": 272.0 },
+          { "minQty": 50, "price": 258.0 },
+          { "minQty": 100, "price": 244.0 },
+          { "minQty": 200, "price": 232.0 }
+        ]
+      }
+    },
+    {
+      "id": "sup-nagpur-fmcg",
+      "name": "Nagpur FMCG Distributors",
+      "market": "Gandhibagh",
+      "deliveryDays": 1,
+      "transportCost": 120,
+      "minOrderQty": 30,
+      "catalog": {
+        "cheeni": [
+          { "minQty": 0, "price": 43.0 },
+          { "minQty": 50, "price": 41.2 },
+          { "minQty": 100, "price": 39.5 },
+          { "minQty": 200, "price": 38.2 }
+        ],
+        "tel": [
+          { "minQty": 0, "price": 132.0 },
+          { "minQty": 50, "price": 127.0 },
+          { "minQty": 100, "price": 122.5 },
+          { "minQty": 200, "price": 118.5 }
+        ],
+        "namak": [
+          { "minQty": 0, "price": 20.5 },
+          { "minQty": 50, "price": 18.5 },
+          { "minQty": 100, "price": 17.0 },
+          { "minQty": 200, "price": 15.8 }
+        ],
+        "saboon": [
+          { "minQty": 0, "price": 30.0 },
+          { "minQty": 50, "price": 27.5 },
+          { "minQty": 100, "price": 25.5 },
+          { "minQty": 200, "price": 24.0 }
+        ],
+        "chai_patti": [
+          { "minQty": 0, "price": 270.0 },
+          { "minQty": 50, "price": 254.0 },
+          { "minQty": 100, "price": 240.0 },
+          { "minQty": 200, "price": 228.0 }
+        ]
+      }
+    },
+    {
+      "id": "sup-orange-city",
+      "name": "Orange City Kirana Supply",
+      "market": "Lakadganj",
+      "deliveryDays": 2,
+      "transportCost": 160,
+      "minOrderQty": 50,
+      "catalog": {
+        "atta": [
+          { "minQty": 0, "price": 34.8 },
+          { "minQty": 50, "price": 33.0 },
+          { "minQty": 100, "price": 31.4 },
+          { "minQty": 200, "price": 30.0 }
+        ],
+        "tel": [
+          { "minQty": 0, "price": 130.5 },
+          { "minQty": 50, "price": 125.0 },
+          { "minQty": 100, "price": 120.0 },
+          { "minQty": 200, "price": 116.0 }
+        ],
+        "namak": [
+          { "minQty": 0, "price": 20.2 },
+          { "minQty": 50, "price": 18.2 },
+          { "minQty": 100, "price": 16.8 },
+          { "minQty": 200, "price": 15.5 }
+        ],
+        "saboon": [
+          { "minQty": 0, "price": 29.8 },
+          { "minQty": 50, "price": 27.0 },
+          { "minQty": 100, "price": 25.0 },
+          { "minQty": 200, "price": 23.5 }
+        ]
+      }
+    },
+    {
+      "id": "sup-mahalaxmi-agency",
+      "name": "Mahalaxmi Wholesale Agency",
+      "market": "Cotton Market",
+      "deliveryDays": 2,
+      "transportCost": 200,
+      "minOrderQty": 60,
+      "catalog": {
+        "saboon": [
+          { "minQty": 0, "price": 29.5 },
+          { "minQty": 50, "price": 27.2 },
+          { "minQty": 100, "price": 25.2 },
+          { "minQty": 200, "price": 23.2 }
+        ],
+        "chai_patti": [
+          { "minQty": 0, "price": 274.0 },
+          { "minQty": 50, "price": 260.0 },
+          { "minQty": 100, "price": 246.0 },
+          { "minQty": 200, "price": 234.0 }
+        ]
+      }
+    }
+  ]
+}
